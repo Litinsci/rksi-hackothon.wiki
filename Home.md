@@ -10,7 +10,7 @@
 > > > - kitchen.html
 > > > - login.html
 > > > - policy.html
-> > - __ __init__.py __
+> > - [__ __init__.py __](https://github.com/Litinsci/rksi-hackothon/wiki/__init__.py)
 > > - __auth.py__
 > > - __main.py__
 > > - __models.py__
@@ -18,8 +18,4 @@
 > > - __UnitPay.py__
 
 > migrations
-
-## __init__.py
-### new
-
 
